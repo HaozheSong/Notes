@@ -1,0 +1,12 @@
+{
+  "showRibbon": false,
+  "enabledCssSnippets": [
+    "black-list-marker",
+    "code-block-border",
+    "hide-indentation-guide",
+    "code-comment-color",
+    "outline-active-text"
+  ],
+  "cssTheme": "Atom",
+  "accentColor": "#0d6efd"
+}
