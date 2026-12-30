@@ -8,6 +8,7 @@
   "defaultViewMode": "preview",
   "mobileNavbarCommands": [
     "app:show-tab-switcher",
+    "onedrive-sync:sync-now",
     "switcher:open",
     "app:go-back",
     "app:go-forward"
