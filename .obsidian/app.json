@@ -1,0 +1,15 @@
+{
+  "showIndentGuide": false,
+  "foldIndent": true,
+  "attachmentFolderPath": "Attachments",
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "showInlineTitle": false,
+  "defaultViewMode": "preview",
+  "mobileNavbarCommands": [
+    "app:show-tab-switcher",
+    "switcher:open",
+    "app:go-back",
+    "app:go-forward"
+  ]
+}
