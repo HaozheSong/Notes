@@ -4,7 +4,8 @@ This workspace holds personal notes on software and machine learning.
 
 ## Writing Style
 
-- Use plain, familiar words and short sentences.
+- Use plain, familiar words. Prefer short phrases and sentence fragments in notes. Use full sentences when needed for clarity.
+- Introduce examples with `Example:` instead of `e.g.,`.
 - Avoid sentence dashes, including em dashes. Hyphens in compound words, identifiers, and list markers are fine. Use ASCII arrows such as `->`, `<-`, `<->`, `=>`, and `<=`.
 - Use the base verb form when the subject is omitted, as in “Create a resource.” Conjugate normally when the subject is present.
 - Avoid first and second person in notes, documentation, commit messages, and other published content. Name the actor or use an imperative. Chat replies, instruction files, and names containing these words are exempt.
