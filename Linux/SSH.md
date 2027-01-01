@@ -95,6 +95,14 @@ Host dev
          visudo -c
          ```
 
+   5. Host: Add the user to the Docker group (optional)
+      - Prerequisite: Existing `docker` group
+      - Replace `sora` with the new username if different
+
+      ```bash
+      sudo usermod -aG docker sora
+      ```
+
 3. Configure public key authentication
    1. Host: Create the SSH directory with owner-only access
 
